@@ -1,0 +1,252 @@
+
+.formcontainer {
+  width:350px;
+  
+  margin: 80px auto;
+  padding: 40px 30px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  font-family: "Poppins", sans-serif;
+}
+
+.formcontainer h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+
+.formcontainer label {
+  display: block;
+  margin-bottom: 6px;
+  color: #555;
+  font-weight: 500;
+}
+
+
+.formcontainer input {
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  width: 300px;
+}
+
+.formcontainer input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.loginbtn {
+  width: 300px;
+  padding: 12px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.loginbtn:hover {
+  background-color: #0056b3;
+}
+
+
+.error-text {
+  color: #d9534f;
+  font-size: 13px;
+  margin-top: -10px;
+  margin-bottom: 10px;
+}
+
+.success-text {
+  color: #28a745;
+  font-size: 13px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+
+.formcontainer p {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #555;
+}
+
+.formcontainer a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.formcontainer a:hover {
+  text-decoration: underline;
+}
+
+
+.loginbtn:disabled {
+  background-color: #7aaef7;
+  cursor: not-allowed;
+}
+
+
+@media (max-width: 480px) {
+  .formcontainer {
+    padding: 30px 20px;
+  }
+
+  .formcontainer h2 {
+    font-size: 22px;
+  }
+
+  .loginbtn {
+    font-size: 15px;
+  }
+}
+
+
+
+
+/* General layout */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Form container */
+.signupcontainer {
+  background-color: #ffffff;
+  padding: 40px 35px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+  width: 380px;
+  display: flex;
+  flex-direction: column;
+}
+
+.signupcontainer h2 {
+  text-align: center;
+  color: #222;
+  margin-bottom: 25px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* Label and input styling */
+.signupcontainer label {
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #444;
+  font-weight: 500;
+}
+
+.signupcontainer input {
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  width: 350px;
+}
+
+.signupcontainer input:focus {
+  outline: none;
+  border-color: #43cea2;
+  box-shadow: 0 0 6px rgba(67, 206, 162, 0.4);
+}
+
+/* Buttons */
+.SignUpbtn {
+  background-color: #43cea2;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.SignUpbtn:hover {
+  background-color: #36a383;
+  transform: translateY(-1px);
+}
+
+/* Error and success messages */
+.error-text {
+  color: #e63946;
+  font-size: 13px;
+  margin-top: -8px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.success-message {
+  color: #2ecc71;
+  font-size: 14px;
+  text-align: center;
+  margin: 10px 0;
+}
+
+.signupcontainer p {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #555;
+}
+
+.signupcontainer a {
+  color: #185a9d;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.signupcontainer a:hover {
+  color: #43cea2;
+}
+
+
+@media (max-width: 420px) {
+  .signupcontainer {
+    width: 90%;
+    padding: 25px;
+  }
+}
+
+.state-card {
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 1rem;
+  width: 250px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: 0.2s;
+}
+
+.state-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.states-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
